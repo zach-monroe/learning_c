@@ -5,6 +5,8 @@
 #include <unistd.h>
 #include <unistdio.h>
 
+// need to implement a method here for searching each line for the match and
+// printing it accordingly. shouldnt be too hard
 int findRegex(FILE *fp, char *search) {
   printf("inside find regex");
 
@@ -17,6 +19,9 @@ int findRegex(FILE *fp, char *search) {
   return 0;
 }
 
+// FIX: recursive directory searching doesn't work. need to work on path
+// construction. FIX: Need to find a better handling for the . .. as we want to
+// get all subdirectories without going above the cwd.
 int searchDirectory(char dirname[], char *search[]) {
 
   char *s1 = ".";
